@@ -46,11 +46,11 @@ Yönetim amaçlı kullanılacak makinede bir browser açılır ve management IP 
 Management konsolunun varsayılan kullanıcı adı: mydlp şifresi: mydlp Bu bilgileri kullanarak giriş yapılır ve MyDLP ürünü yönetilir. 
 
 Deneme lisansı [https://accounts.comodo.com/account/login](https://accounts.comodo.com/account/login) adresine mail adresiyle kayıt olup, lisans talebinde bulunulur. Emaile gelen doğrulama kodunu doğrulattıktan sonra lisans bilgisi elde edilir. 
-![](https://cloud.githubusercontent.com/assets/20702065/17457902/4a582366-5c0d-11e6-9a03-c1d484107774.png)
+<img width="800" src="https://cloud.githubusercontent.com/assets/20702065/17457902/4a582366-5c0d-11e6-9a03-c1d484107774.png">
 ![](https://cloud.githubusercontent.com/assets/20702065/17457913/5e91fa3c-5c0d-11e6-900b-9b68f72c204e.png)
 
 Daha sonra MyDLP yönetim arayüzüne bağlanıp, aşağıdaki ekrana lisans kodu girilir ve lisansın doğrulanması beklenir.
-![](https://cloud.githubusercontent.com/assets/20702065/17457919/6b0dd998-5c0d-11e6-88b6-039349ebb5a6.png)
+<img width="800" src="https://cloud.githubusercontent.com/assets/20702065/17457919/6b0dd998-5c0d-11e6-88b6-039349ebb5a6.png">
 
 Lisans doğrulandıktan sonra yönetim arayüzü politikaları belirlemek için hazır hale gelir. 
-<img width="1079" alt="screen shot 2016-07-30 at 19 39 49" src="https://cloud.githubusercontent.com/assets/20702065/17458000/9605bb60-5c0e-11e6-8a9b-1eb947c69435.png">
+<img width="800" alt="screen shot 2016-07-30 at 19 39 49" src="https://cloud.githubusercontent.com/assets/20702065/17458000/9605bb60-5c0e-11e6-8a9b-1eb947c69435.png">
