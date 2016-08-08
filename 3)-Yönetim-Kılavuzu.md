@@ -10,26 +10,26 @@ Veri Transfer Kuralı oluşturmak için, "Policy" e tıklanır, Sol tarafta "Pol
 
 Örnek olarak web kuralı seçilir.
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469558/0dbb1586-5d3d-11e6-8bbc-48f049844c6a.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469558/0dbb1586-5d3d-11e6-8bbc-48f049844c6a.png">
 
 Kaynak olarak (Source) Network, Computer Name, Single User, Active Directory Object, Endpoint seçilebilir.
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469559/0ff1fd74-5d3d-11e6-9bf8-40069b627b72.png)
-![](https://cloud.githubusercontent.com/assets/20702065/17469562/14c72c16-5d3d-11e6-8198-13bdfbada734.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469559/0ff1fd74-5d3d-11e6-9bf8-40069b627b72.png">
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469562/14c72c16-5d3d-11e6-8198-13bdfbada734.png">
 
 Hedef (Destination) seçilir.
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469563/175a59ee-5d3d-11e6-8659-f9d7d97c0269.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469563/175a59ee-5d3d-11e6-8659-f9d7d97c0269.png">
 
 İzlenecek veri tipi seçilir. 
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469564/19d22382-5d3d-11e6-9890-3cf46e6ddba4.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469564/19d22382-5d3d-11e6-9890-3cf46e6ddba4.png">
 
 Veri sızıntısı tespit edildiğince alınacak aksiyon seçilir ve kural kaydedilir.
-![](https://cloud.githubusercontent.com/assets/20702065/17469566/1c4f506c-5d3d-11e6-84aa-5d0840ae24a2.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17469566/1c4f506c-5d3d-11e6-84aa-5d0840ae24a2.png">
 
 Kural ekleme tamamlandıktan sonra ana ekranda sağ üst köşede bulunan "İnstall Policy" e tıklanarak değişikliklerin uygulanması sağlanır. 
-![](https://cloud.githubusercontent.com/assets/20702065/17470898/bb54b656-5d48-11e6-910d-f00233f79105.png)
+<img width="600" height="400" src="https://cloud.githubusercontent.com/assets/20702065/17470898/bb54b656-5d48-11e6-910d-f00233f79105.png">
 
 Bu yöntemle istenen tüm kurallar eklenebilir. 
 Daha fazla örnek bir sonraki bölümde gösterilmiştir. 
@@ -62,16 +62,16 @@ Veri Keşif kuralları ile kritik ve hassas veri içeren dosyalar keşfedilebili
 
 Keşif Kuralı oluşturmak için "Policy" e tıklanır ve sol taraftaki menüden "Discovery Policy" seçilir. 
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469902/61527970-5d40-11e6-8d58-0ab44dd732c7.png)
+<img width="600" src="https://cloud.githubusercontent.com/assets/20702065/17469902/61527970-5d40-11e6-8d58-0ab44dd732c7.png">
 
 Keşif yapılacak hedef seçilir. 
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469903/62b21b18-5d40-11e6-8b1b-5f3d6d1726f3.png)
+<img width="600" src="https://cloud.githubusercontent.com/assets/20702065/17469903/62b21b18-5d40-11e6-8b1b-5f3d6d1726f3.png">
 
 Aranacak bilgi belirlenir.
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469909/66b9c580-5d40-11e6-95cf-adef5fa7ba54.png)
+<img width="600" height="300" src="https://cloud.githubusercontent.com/assets/20702065/17469909/66b9c580-5d40-11e6-95cf-adef5fa7ba54.png">
 
 Alınacak aksiyon belirlenerek kural kaydedilir.
 
-![](https://cloud.githubusercontent.com/assets/20702065/17469907/64278adc-5d40-11e6-8b74-ba3d99e31e8d.png)
+<img width="600" height="300" src="https://cloud.githubusercontent.com/assets/20702065/17469907/64278adc-5d40-11e6-8b74-ba3d99e31e8d.png">
