@@ -82,7 +82,7 @@ Bu bölümde çok sayıda örnek MyDLP Yönetim Politikası oluşturulmuş, son 
 
 ![](https://cloud.githubusercontent.com/assets/20702065/17470909/c629b612-5d48-11e6-83a5-4c0c4e3dc85d.png)
 
-# Web Kuralı Oluşturma (keyword) 
+# Web Kuralı Oluşturma (Anahtar Sözcük-Keyword İzleme) 
 
 * MyDLP Server Yönetim Arayüzüne bağlanılır. 
 * Policy/General Policy'ye tıklanır. Add butonuna basılır. Kural oluşturma sihirbazı başlar.
